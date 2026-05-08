@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari – Official Website</title>
+    <meta name="description" content="Discover Ferrari sports cars, racing, collections and experiences.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <!-- Logo -->
+            <a href="#" class="nav-logo" aria-label="Home">
+                <img src="image/ferrari.png" alt="">
+            </a>
+
+            <!-- Navigation Menu -->
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#racing" class="nav-link">RACING</a></li>
+                <li class="nav-item"><a href="#range" class="nav-link">SPORTS CARS</a></li>
+                <li class="nav-item"><a href="#collections" class="nav-link">COLLECTIONS</a></li>
+                <li class="nav-item"><a href="#experiences" class="nav-link">EXPERIENCES</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">ABOUT US</a></li>
+            </ul>
+
+            <!-- Nav Actions -->
+            <div class="nav-actions">
+                <button class="nav-action-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <circle cx="11" cy="11" r="7"/>
+                        <path d="M21 21l-4.35-4.35"/>
+                    </svg>
+                </button>
+                <button class="nav-action-btn lang-btn" aria-label="Language">
+                    <span>UZ</span>
+                </button>
+                <button class="nav-action-btn" aria-label="Account">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </button>
+                <button class="nav-hamburger" id="menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-menu-list">
+            <li><a href="#racing">RACING</a></li>
+            <li><a href="#range">SPORTS CARS</a></li>
+            <li><a href="#collections">COLLECTIONS</a></li>
+            <li><a href="#experiences">EXPERIENCES</a></li>
+            <li><a href="#about">ABOUT US</a></li>
+        </ul>
+    </div>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-media">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="carvideo.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-label">Racing</span>
+            <h1 class="hero-title">SCUDERIA FERRARI</h1>
+            <a href="#" class="hero-cta">
+                <span>DISCOVER</span>
+                <span class="cta-circle">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </span>
+            </a>
+        </div>
+        <div class="hero-indicators">
+            <button class="hero-dot active" aria-label="Slide 1"></button>
+            <button class="hero-dot" aria-label="Slide 2"></button>
+            <button class="hero-dot" aria-label="Slide 3"></button>
+        </div>
+    </section>
+
+    <!-- ===== FERRARI RANGE ===== -->
+    <section class="section section-dark" id="range">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ferrari Range</h2>
+                <a href="#" class="section-link">
+                    SEE ALL MODELS
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="range-grid">
+                <div class="range-card">
+                    <div class="range-card-image">
+                        <img src="images/car1.png" alt="SF90 Stradale" loading="lazy">
+                    </div>
+                    <div class="range-card-info">
+                        <h3 class="range-card-name">SF90 Stradale</h3>
+                        <span class="range-card-type">Hybrid</span>
+                    </div>
+                </div>
+                <div class="range-card">
+                    <div class="range-card-image">
+                        <img src="images/car2.png" alt="296 GTB" loading="lazy">
+                    </div>
+                    <div class="range-card-info">
+                        <h3 class="range-card-name">296 GTB</h3>
+                        <span class="range-card-type">Berlinetta</span>
+                    </div>
+                </div>
+                <div class="range-card">
+                    <div class="range-card-image">
+                        <img src="images/car3.png" alt="Ferrari Roma" loading="lazy">
+                    </div>
+                    <div class="range-card-info">
+                        <h3 class="range-card-name">Roma</h3>
+                        <span class="range-card-type">Coupé</span>
+                    </div>
+                </div>
+                <div class="range-card">
+                    <div class="range-card-image placeholder-car">
+                        <div class="placeholder-gradient"></div>
+                    </div>
+                    <div class="range-card-info">
+                        <h3 class="range-card-name">Purosangue</h3>
+                        <span class="range-card-type">Four-door</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONFIGURE SECTION ===== -->
+    <section class="section configure-section">
+        <div class="configure-bg"></div>
+        <div class="configure-overlay"></div>
+        <div class="configure-content">
+            <span class="configure-label">Personalisation</span>
+            <h2 class="configure-title">CONFIGURE YOUR FERRARI</h2>
+            <p class="configure-desc">Create the car of your dreams with our online configurator. Choose from a wide range of colours, trims and accessories.</p>
+            <a href="#" class="btn-outline">
+                <span>START CONFIGURING</span>
+                <span class="cta-circle dark">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== RACING / SCUDERIA ===== -->
+    <section class="section section-dark" id="racing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Scuderia Ferrari</h2>
+                <a href="#" class="section-link">
+                    ALL RACING NEWS
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="racing-grid">
+                <div class="racing-card racing-card-large">
+                    <div class="racing-card-image">
+                        <div class="racing-placeholder">
+                            <div class="racing-gradient"></div>
+                        </div>
+                    </div>
+                    <div class="racing-card-content">
+                        <span class="racing-tag">Formula 1</span>
+                        <h3 class="racing-card-title">Scuderia Ferrari HP – Season 2025</h3>
+                        <p class="racing-card-desc">Follow the latest results and news from the Scuderia Ferrari HP Formula 1 team.</p>
+                        <a href="#" class="card-link">
+                            DISCOVER
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="racing-side">
+                    <div class="racing-card racing-card-small">
+                        <div class="racing-card-image">
+                            <div class="racing-placeholder small">
+                                <div class="racing-gradient alt"></div>
+                            </div>
+                        </div>
+                        <div class="racing-card-content">
+                            <span class="racing-tag">Hypercar</span>
+                            <h3 class="racing-card-title">Ferrari 499P – WEC Championship</h3>
+                            <a href="#" class="card-link">
+                                DISCOVER
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="racing-card racing-card-small">
+                        <div class="racing-card-image">
+                            <div class="racing-placeholder small">
+                                <div class="racing-gradient third"></div>
+                            </div>
+                        </div>
+                        <div class="racing-card-content">
+                            <span class="racing-tag">GT Racing</span>
+                            <h3 class="racing-card-title">Ferrari Competizioni GT</h3>
+                            <a href="#" class="card-link">
+                                DISCOVER
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LATEST STORIES ===== -->
+    <section class="section section-dark" id="stories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest Stories</h2>
+                <a href="#" class="section-link">
+                    ALL STORIES
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="stories-grid">
+                <article class="story-card">
+                    <div class="story-card-image">
+                        <div class="story-placeholder s1"></div>
+                    </div>
+                    <div class="story-card-content">
+                        <span class="story-date">05 May 2025</span>
+                        <h3 class="story-title">The New Era of Ferrari Innovation</h3>
+                        <a href="#" class="card-link">
+                            READ MORE
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                <article class="story-card">
+                    <div class="story-card-image">
+                        <div class="story-placeholder s2"></div>
+                    </div>
+                    <div class="story-card-content">
+                        <span class="story-date">28 April 2025</span>
+                        <h3 class="story-title">Ferrari at the Milan Design Week</h3>
+                        <a href="#" class="card-link">
+                            READ MORE
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                <article class="story-card">
+                    <div class="story-card-image">
+                        <div class="story-placeholder s3"></div>
+                    </div>
+                    <div class="story-card-content">
+                        <span class="story-date">15 April 2025</span>
+                        <h3 class="story-title">Universo Ferrari: A Journey Through Excellence</h3>
+                        <a href="#" class="card-link">
+                            READ MORE
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COLLECTIONS ===== -->
+    <section class="section section-dark" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ferrari Collections</h2>
+                <a href="#" class="section-link">
+                    VISIT THE STORE
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="collections-grid">
+                <div class="collection-card">
+                    <div class="collection-image c1"></div>
+                    <h3 class="collection-name">New Arrivals</h3>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-image c2"></div>
+                    <h3 class="collection-name">Apparel</h3>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-image c3"></div>
+                    <h3 class="collection-name">Accessories</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCES ===== -->
+    <section class="section experiences-section" id="experiences">
+        <div class="experiences-bg"></div>
+        <div class="experiences-overlay"></div>
+        <div class="experiences-content">
+            <span class="configure-label">Experiences</span>
+            <h2 class="configure-title">UNIVERSO FERRARI</h2>
+            <p class="configure-desc">Immerse yourself in the world of Ferrari with unforgettable experiences. From factory tours to driving events.</p>
+            <a href="#" class="btn-outline">
+                <span>EXPLORE</span>
+                <span class="cta-circle dark">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="section section-dark newsletter-section" id="about">
+        <div class="container newsletter-container">
+            <h2 class="newsletter-title">Stay Updated</h2>
+            <p class="newsletter-desc">Subscribe to the Ferrari newsletter and be the first to know about new models, events and exclusive content.</p>
+            <form class="newsletter-form" onsubmit="event.preventDefault()">
+                <input type="email" placeholder="Enter your email address" class="newsletter-input" required>
+                <button type="submit" class="newsletter-btn">SUBSCRIBE</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-heading">Ferrari</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Sports Cars</a></li>
+                        <li><a href="#">Concept Cars</a></li>
+                        <li><a href="#">Configurator</a></li>
+                        <li><a href="#">Pre-Owned</a></li>
+                        <li><a href="#">Financial Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Racing</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Formula 1</a></li>
+                        <li><a href="#">Endurance</a></li>
+                        <li><a href="#">GT Racing</a></li>
+                        <li><a href="#">Ferrari Challenge</a></li>
+                        <li><a href="#">Esports</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Collections & Experiences</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Ferrari Store</a></li>
+                        <li><a href="#">Ferrari Museums</a></li>
+                        <li><a href="#">Ferrari World</a></li>
+                        <li><a href="#">Driving Experiences</a></li>
+                        <li><a href="#">Factory Tours</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">About</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">History</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Corporate</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-social">
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="white" stroke="none"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="YouTube">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0C.488 3.45.029 5.804 0 12c.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0C23.512 20.55 23.971 18.196 24 12c-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 4-8 4z"/></svg>
+                </a>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Legal Notes</a>
+                </div>
+                <p class="footer-copyright">© 2025 Ferrari S.p.A. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            mobileMenu.classList.toggle('open');
+            document.body.classList.toggle('menu-open');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                mobileMenu.classList.remove('open');
+                document.body.classList.remove('menu-open');
+            });
+        });
+
+        // Hero dots
+        const dots = document.querySelectorAll('.hero-dot');
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                dots.forEach(d => d.classList.remove('active'));
+                dot.classList.add('active');
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.range-card, .racing-card, .story-card, .collection-card, .section-header').forEach(el => {
+            el.classList.add('animate-in');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
